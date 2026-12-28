@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/Swetha-28-aug/LeetCode-Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Swetha-28-aug/LeetCode-Solutions/tree/master/1970-last-day-where-you-can-still-cross) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Swetha-28-aug/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Swetha-28-aug/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
@@ -256,4 +257,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Swetha-28-aug/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Swetha-28-aug/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
